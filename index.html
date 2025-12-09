@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asen Georgiev — Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="logo" href="#home">AG</a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu">☰</button>
+      <ul id="menu" class="menu">
+        <li><a href="#home" data-link>Home</a></li>
+        <li><a href="#html" data-link>HTML</a></li>
+        <li><a href="#css" data-link>CSS</a></li>
+        <li><a href="#js" data-link>JavaScript</a></li>
+        <li><a href="#resume" data-link>Resume</a></li>
+        <li><a href="#hobby" data-link>Hobbies</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section id="home" class="section hero" data-section>
+      <div class="container">
+        <h1>Asen Georgiev</h1>
+        <p class="sub">Software Development Student • Bow Valley College - Calgary.</p>
+        <a href="#resume" class="btn">View Resume</a>
+      </div>
+    </section>
+
+    <section id="html" class="section" data-section>
+      <div class="container">
+        <h2>HTML Cheat Sheet</h2>
+        <p class="sub">Three essential HTML snippets for reference.</p>
+
+        <div class="grid">
+          <article class="card">
+            <header><strong>Document Skeleton</strong></header>
+            <pre><code>&lt;!doctype html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;My Webpage&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello World!&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+            <button class="copy">Copy</button>
+          </article>
+
+          <article class="card">
+            <header><strong>Basic Table</strong></header>
+            <pre><code>&lt;table&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Asen&lt;/td&gt;
+    &lt;td&gt;24&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+            <button class="copy">Copy</button>
+          </article>
+
+          <article class="card">
+            <header><strong>Form Example</strong></header>
+            <pre><code>&lt;form action="/submit" method="post"&gt;
+  &lt;label for="name"&gt;Name:&lt;/label&gt;
+  &lt;input type="text" id="name" name="name"&gt;
+  &lt;label for="adr"&gt;Address:&lt;/label&gt;
+  &lt;input type="text" id="adr" name="adr"&gt;
+  &lt;button type="submit"&gt;Send&lt;/button&gt;
+&lt;/form&gt;
+
+
+</code>
+</pre>
+            <button class="copy">Copy</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="css" class="section" data-section>
+      <div class="container">
+        <h2>CSS Cheat Sheet</h2>
+        <p class="sub">Three key styling examples for layout and design.</p>
+
+        <div class="grid">
+          <article class="card">
+            <header><strong>Flexbox Centering</strong></header>
+            <pre><code>.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}</code></pre>
+            <button class="copy">Copy</button>
+          </article>
+
+          <article class="card">
+            <header><strong>Button Hover</strong></header>
+            <pre><code>.btn:hover {
+  background-color: #20a8d8;
+  color: #fff;
+  transition: 0.3s;
+}</code></pre>
+            <button class="copy">Copy</button>
+          </article>
+
+          <article class="card">
+            <header><strong>Card Shadow</strong></header>
+            <pre><code>.card {
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  border-radius: 8px;
+}
+</code>
+</pre>
+            <button class="copy">Copy</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="js" class="section" data-section>
+      <div class="container">
+        <h2>JavaScript Cheat Sheet</h2>
+        <p class="sub">Three core ES6 examples for interactive web features.</p>
+
+        <div class="grid">
+          <article class="card">
+            <header><strong>Arrow Function</strong></header>
+            <pre><code>const sum = (a, b) => a + b;
+console.log(sum(2, 3));
+</code>
+</pre>
+            <button class="copy">Copy</button>
+          </article>
+
+          <article class="card">
+            <header><strong>Event Listener</strong></header>
+            <pre><code>document.querySelector('.btn')
+  .addEventListener('click',
+  () => alert('Clicked!'));
+</code></pre>
+            <button class="copy">Copy</button>
+          </article>
+
+          <article class="card">
+            <header><strong>Array Map()</strong></header>
+            <pre><code>const numbers = [1, 2, 3];
+const doubled = numbers.map(n => n * 2);
+console.log(doubled);</code></pre>
+            <button class="copy">Copy</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="resume" class="section" data-section>
+      <div class="container">
+        <h2>Resume</h2>
+        <section class="resume-block">
+          <p class="sub">Motivated web dev student focusing on clean, modern design and accessibility.</p>
+        </section>
+        <section class="resume-block">
+          <h3>Skills</h3>
+          <ul class="chips">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript (ES6)</li>
+            <li>React</li><li>Node</li><li>Vue</li><li>Next.js</li>
+            <li>React Native</li><li>Redux</li><li>React Query</li>
+            <li>Bootstrap</li><li>Tailwind CSS</li>
+            <li>Responsive Design</li><li>Git/GitHub</li>
+          </ul>
+        </section>
+      </div>
+    </section>
+
+    <!-- Hobby -->
+  <section id="hobby" class="section" data-section>
+  <div class="container">
+    <h2>Hobbies: Karate, Gaming & Guitar</h2>
+    <p class="sub">
+      Outside of coding, I stay balanced through martial arts, creative music sessions,
+      and exploring immersive worlds in gaming. Each keeps me focused, curious, and inspired.
+    </p>
+
+    <div class="gallery">
+      <figure>
+        <img src="assets/img/karate.jpg" alt="Karate training">
+        <figcaption>Practicing discipline and balance through karate.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="assets/img/games.jpg" alt="Gaming setup">
+        <figcaption>Diving into games to relax and spark creativity.</figcaption>
+      </figure>
+
+      <figure>
+        <img src="assets/img/guitar.jpg" alt="Playing guitar">
+        <figcaption>Expressing ideas through music and rhythm.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Asen Georgiev • <a href="#home" class="back">Back to top</a></small>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
